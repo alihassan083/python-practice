@@ -24,3 +24,11 @@ I write code myself daily and add new files as I learn. I keep each day's practi
 Ali Hassan — BS Information Technology graduate learning programming step by step.
 
 GitHub profile: [github.com/alihassan083](https://github.com/alihassan083)
+
+## My Practice Projects
+
+These are practice projects I built while learning Python to strengthen my basics:
+
+- [Expense Tracker](https://github.com/alihassan083/expense-tracker) — Command line expense tracker with JSON storage, categories, and monthly totals.
+- [Password Generator](https://github.com/alihassan083/password-generator) — Command line password generator with length and character options and strength check.
+- [To Do App](https://github.com/alihassan083/todo-app) — Command line to-do app to add, list, complete, and delete tasks with JSON storage.

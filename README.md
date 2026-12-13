@@ -14,6 +14,9 @@ This is my daily Python practice as I learn programming step by step. I write sm
   - Marks grading
   - Counting
   - Squares
+- [`2026-12-11-practice.py`](2026-12-11-practice.py) — 11 December 2026 Google Colab practice: while loop, dictionaries, pass or fail checks, and functions.
+- [`2026-12-12-practice.py`](2026-12-12-practice.py) — 12 December 2026 Google Colab practice: square and add functions, try/except input, and reading a file.
+- [`2026-12-13-practice.py`](2026-12-13-practice.py) — 13 December 2026 Google Colab practice: writing, appending, reading, and removing lines in text files.
 
 ## How I Practice
 
@@ -24,11 +27,3 @@ I write code myself daily and add new files as I learn. I keep each day's practi
 Ali Hassan — BS Information Technology graduate learning programming step by step.
 
 GitHub profile: [github.com/alihassan083](https://github.com/alihassan083)
-
-## My Practice Projects
-
-These are practice projects I built while learning Python to strengthen my basics:
-
-- [Expense Tracker](https://github.com/alihassan083/expense-tracker) — Command line expense tracker with JSON storage, categories, and monthly totals.
-- [Password Generator](https://github.com/alihassan083/password-generator) — Command line password generator with length and character options and strength check.
-- [To Do App](https://github.com/alihassan083/todo-app) — Command line to-do app to add, list, complete, and delete tasks with JSON storage.

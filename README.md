@@ -16,7 +16,7 @@ This is my daily Python practice as I learn programming step by step. I write sm
   - Squares
 - [`2026-12-11-practice.py`](2026-12-11-practice.py) — 11 December 2026 Google Colab practice: while loop, dictionaries, pass or fail checks, and functions.
 - [`2026-12-12-practice.py`](2026-12-12-practice.py) — 12 December 2026 Google Colab practice: square and add functions, try/except input, and reading a file.
-- [`2026-12-13-practice.py`](2026-12-13-practice.py) — 13 December 2026 Google Colab practice: writing, appending, reading, and removing lines in text files.
+- [`2026-12-13-practice.py`](2026-12-13-practice.py) — 13 December 2026 Google Colab practice: writing, appending, reading, and removing lines in text files, including later cells that remove a fruit or car by user input and replace a student name in a file.
 
 ## How I Practice
 
